@@ -1,0 +1,16 @@
+/build/
+/lake-packages/
+/.lake/
+
+result
+result-*
+.direnv/
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+.envrc.local
